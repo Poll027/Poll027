@@ -1,5 +1,5 @@
 <h1 align="center">Hiii, I'm Folajuwon Olubadejo</h1>
-<h3 align="center">A devoted Machine Learning/AO Engineer and Data Scientist (I do the most, I know))</h3>
+<h3 align="center">A devoted Machine Learning/AI Engineer and Data Scientist (I do the most, I know))</h3>
 
 - 🌱 I’m currently learning **Model Context Protocol, Model Finetuning and Creation, Neural Nets Computer Vision and much more**
 
